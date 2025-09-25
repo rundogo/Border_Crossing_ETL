@@ -1,0 +1,7 @@
+data/
+dbt/
+__pycache__
+adhoc_code/
+.env
+.prefectignore
+prefect.yaml
