@@ -4,7 +4,7 @@ from sqlalchemy import create_engine, text
 import psycopg2
 import pandas as pd
 from datetime import date
-from getEnvironment import getMysqlEnv, getPostgresEnv
+from .getEnvironment import getMysqlEnv, getPostgresEnv
 
 def load_to_postgresql(data: pd.DataFrame):
     #Get environment variables

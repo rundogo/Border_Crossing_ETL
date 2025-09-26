@@ -4,7 +4,7 @@ from sqlalchemy import create_engine, text
 import pymysql
 import pandas as pd
 from datetime import date
-from getEnvironment import getMysqlEnv, getPostgresEnv
+from .getEnvironment import getMysqlEnv, getPostgresEnv
 
 #Watermark/control table will be needed
 def getPostgresqlWatermark():
